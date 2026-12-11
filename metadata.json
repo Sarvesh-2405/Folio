@@ -1,0 +1,6 @@
+{
+  "name": "Folio — Interactive Docs, PDF Studio & Code Terminal",
+  "description": "Create rich documents with embedded live Python terminals for teaching, edit PDFs directly, and convert PDFs into editable documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
